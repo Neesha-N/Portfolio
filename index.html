@@ -1,0 +1,131 @@
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Portfolio</title>
+        <style>
+            body{
+                background: linear-gradient(270deg,pink,rgb(187, 187, 228));
+                
+                animation: gradientMove 15s ease infinite;
+            }
+            
+            html{
+                scroll-behavior: smooth;
+            }
+            
+            .hm{
+                font-size: 90px;
+                padding-left: 250px;
+                
+                padding-top: 10px;
+            }
+            .hm p:nth-child(2){
+                text-indent: 20%;
+            }
+            .hm p:nth-child(3){
+                text-indent: 30%;
+            }
+            .ab{
+                font-size: 30px;
+                
+                padding-top: 2px;
+            }
+            .cr{
+                font-size: 30px;
+                
+                padding-top: 2px;
+            }
+            .pr{
+                font-size: 30px;
+                
+                padding-top: 2px;
+            }
+            .cn{
+                font-size: 30px;
+                
+                padding-top: 2px;
+            }
+           
+            .pr p:nth-child(3){
+                text-indent: 10%;
+            }
+            @media (max-width:600px) {
+                body{
+                    font-size: 20px;
+                }
+            }
+            nav {
+    
+    padding: 10px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    backdrop-filter: blur(10px);
+}
+nav a {
+    color: black;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+nav a:hover {
+    color: white;
+    background: rgba(0, 0, 0, 0.3);
+    padding: 5px 10px;
+    border-radius: 10px;
+}
+
+        </style>
+       
+    </head>
+    <body>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#courses">Courses</a>
+            <a href="#project">Project</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <section id="home" class="hm">
+           <p> <strong>HII!<br></strong></P>
+           <P><strong>I'M</strong></P>
+           <P><strong>NEESHA N</strong></P>
+        </section>
+        <section id="about" class="ab">
+        <h2>About:</h2>
+        <p><strong>Name :</strong> Neesha N<br>
+            <strong>Institue :</strong> Mangalore Institue of Technology and Engineering<br>
+            <strong>Branch :</strong> Computer Science and Engineering<br>
+            <strong>Year :</strong> 3rd<br>
+            <strong>Field of interest :</strong> Full Stack<br>
+        </p></section>
+        <!--<hr style="border: 1px dotted black;">-->
+        <section id="courses" class="cr">
+        <h2>Courses</h2>
+        <ul>
+            <li>Ui path Automation</li>
+            <li>RPA developer</li>
+        </ul></section>
+        <!--<hr style="border: 1px dotted black;">-->
+        <section id="project" class="pr">
+        <h2>Projects</h2>
+        <ul>
+            <li>Water level indicator using Aurdino</li>
+            <li>Automatic street light</li>
+            <li>Interactive and non-interactive web pages</li>
+        </ul>
+    </section>
+        <!--<hr style="border: 1px dotted black;">-->
+        <section id="contact" class="cn">
+        <h2>Contact</h2>
+        <p>
+            <strong>email : </strong><a href="mailto:nneesha430@gmail.com">nneesha430@gmail.com</a><br>
+            <strong>LinkedIn : </strong><a href="https://www.linkedin.com/in/neesha-n-8a9a66298/">linkedin.com/in/neesha-n-8a9a66298/</a><br>
+            <strong>LeetCode : </strong><a href="https://leetcode.com/u/Neesha_N/">leetcode.com/u/Neesha_N/</a><br>
+            <strong>gitHub : </strong><a href="https://github.com/Neesha-N">github.com/Neesha-N</a>
+        </p></section>
+    </body>
+</html>
